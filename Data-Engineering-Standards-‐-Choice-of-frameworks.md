@@ -1,0 +1,1 @@
+The first point to consider when it comes to data engineering is the choice of frameworks / tools and the compute power required to process/curate the data. The prime driving factor to determine the choice of tools/frameworks and the compute power is the volume of the data for the use case it is intended to. 
